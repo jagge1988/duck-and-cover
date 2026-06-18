@@ -371,7 +371,8 @@ class AIStrategy {
     nonSpatialInput[15] = gameState.round / 3.0;
 
     final result = cnn.forward(spatialInput, nonSpatialInput);
-    return result.output;
+    // Invert Q-value because Expectimax minimizes the score
+    return -result.output;
   }
 
   // Expectimax Search (Depth 1 or 2)
