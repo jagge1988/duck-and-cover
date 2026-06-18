@@ -25,7 +25,7 @@ class GameTheme {
         bodyMedium: GoogleFonts.outfit(color: textLight),
         titleLarge: GoogleFonts.outfit(fontWeight: FontWeight.bold, color: textLight),
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         color: surfaceTeal,
         elevation: 8,
         shape: RoundedRectangleBorder(
